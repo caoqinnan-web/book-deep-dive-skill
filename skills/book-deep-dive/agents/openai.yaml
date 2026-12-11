@@ -1,0 +1,6 @@
+interface:
+  display_name: "书籍深度研读"
+  short_description: "用分析阅读前八条规则拆解整本书，生成中文研读仪表盘与阅读路线"
+  default_prompt: "用 $book-deep-dive 为《书名》生成中文书籍深度研读仪表盘。"
+  icon_small: "./assets/codex-skill-icon.png"
+  icon_large: "./assets/codex-skill-icon.png"
